@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate",
+  "description": "Minimalist monochrome Android authentication system powered by Google Sign-In and Firebase Authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
